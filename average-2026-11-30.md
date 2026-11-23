@@ -9,7 +9,8 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | Párbeszéd | Együtt | LMP | MKKP | MSZP | DK | MSZP–Párbeszéd | UO | SzocDem | MLP | MM | MMM | TISZA | Fidesz–KDNP | Hazánk | Jobbik | NP | 2RK |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 0–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 56–70% <br> 13–15 | 19–29% <br> 4–6 | 6–12% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| N/A | Poll Average | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 0–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 56–70% <br> 13–15 | 19–29% <br> 4–6 | 5–12% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| [5–12 November 2026](2026-11-12-21Kutatóközpont.html) | 21 Kutatóközpont | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 65–71% <br> 14–16 | 21–27% <br> 4–6 | 5–8% <br> 0–1 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [29 October–4 November 2026](2026-11-04-Medián.html) | Medián <br> HVG | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 65–71% <br> 14–16 | 18–23% <br> 4–5 | 9–13% <br> 2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [28 October–2 November 2026](2026-11-02-RepublikonIntézet.html) | Republikon Intézet | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 60–66% <br> 13–15 | 23–29% <br> 5–6 | 6–10% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [7–18 October 2026](2026-10-18-ZRIZáveczResearch.html) | ZRI Závecz Research | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 63–69% <br> 14–15 | 20–26% <br> 4–5 | 7–11% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
@@ -64,9 +65,9 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#mlp-(re)">MLP (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#momentum-mozgalom-(re)">Momentum Mozgalom (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#mindenki-magyarországa-mozgalom-(epp)">Mindenki Magyarországa Mozgalom (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#tisztelet-és-szabadság-(epp)">Tisztelet és Szabadság (EPP)</a> | 0.0% | 63.0% | 58.3–68.0% |57.2–68.9% | 56.4–69.5% | 55.0–70.7% |
-| <a href="#fidesz–kereszténydemokrata-néppárt-(pfe)">Fidesz–Kereszténydemokrata Néppárt (PfE)</a> | 0.0% | 25.2% | 20.3–27.5% |19.4–28.2% | 18.8–28.7% | 17.7–29.8% |
-| <a href="#mi-hazánk-mozgalom-(esn)">Mi Hazánk Mozgalom (ESN)</a> | 0.0% | 9.1% | 7.0–11.6% |6.5–12.1% | 6.2–12.5% | 5.6–13.3% |
+| <a href="#tisztelet-és-szabadság-(epp)">Tisztelet és Szabadság (EPP)</a> | 0.0% | 63.8% | 58.7–68.6% |57.4–69.4% | 56.5–70.0% | 55.1–71.0% |
+| <a href="#fidesz–kereszténydemokrata-néppárt-(pfe)">Fidesz–Kereszténydemokrata Néppárt (PfE)</a> | 0.0% | 24.9% | 20.6–27.4% |19.5–28.1% | 18.9–28.6% | 17.8–29.7% |
+| <a href="#mi-hazánk-mozgalom-(esn)">Mi Hazánk Mozgalom (ESN)</a> | 0.0% | 8.8% | 6.2–11.4% |5.7–12.0% | 5.3–12.4% | 4.8–13.3% |
 | <a href="#jobbik-(ni)">Jobbik (NI)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#nép-pártján-(*)">Nép Pártján (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#második-reformkor-(*)">Második Reformkor (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
@@ -81,17 +82,17 @@ Only polls for which at least the sample size has been published are included in
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0% | 100% |  |
-| 3.5–4.5% | 0% | 100% |  |
-| 4.5–5.5% | 0.4% | 100% |  |
-| 5.5–6.5% | 5% | 99.6% |  |
-| 6.5–7.5% | 12% | 95% |  |
-| 7.5–8.5% | 19% | 82% |  |
-| 8.5–9.5% | 23% | 63% | Median |
-| 9.5–10.5% | 16% | 41% |  |
-| 10.5–11.5% | 14% | 24% |  |
-| 11.5–12.5% | 8% | 10% |  |
+| 3.5–4.5% | 0.2% | 100% |  |
+| 4.5–5.5% | 4% | 99.8% |  |
+| 5.5–6.5% | 11% | 96% |  |
+| 6.5–7.5% | 14% | 85% |  |
+| 7.5–8.5% | 17% | 71% |  |
+| 8.5–9.5% | 20% | 54% | Median |
+| 9.5–10.5% | 14% | 35% |  |
+| 10.5–11.5% | 12% | 21% |  |
+| 11.5–12.5% | 7% | 9% |  |
 | 12.5–13.5% | 2% | 2% |  |
-| 13.5–14.5% | 0.3% | 0.3% |  |
+| 13.5–14.5% | 0.2% | 0.3% |  |
 | 14.5–15.5% | 0% | 0% |  |
 
 ### Tisztelet és Szabadság (EPP)
@@ -155,24 +156,24 @@ Only polls for which at least the sample size has been published are included in
 | 51.5–52.5% | 0% | 100% |  |
 | 52.5–53.5% | 0% | 100% |  |
 | 53.5–54.5% | 0.2% | 100% |  |
-| 54.5–55.5% | 0.8% | 99.8% |  |
-| 55.5–56.5% | 2% | 99.0% |  |
-| 56.5–57.5% | 4% | 97% |  |
-| 57.5–58.5% | 4% | 93% |  |
-| 58.5–59.5% | 5% | 89% |  |
-| 59.5–60.5% | 7% | 84% |  |
-| 60.5–61.5% | 10% | 77% |  |
-| 61.5–62.5% | 11% | 66% |  |
-| 62.5–63.5% | 11% | 55% | Median |
-| 63.5–64.5% | 9% | 44% |  |
-| 64.5–65.5% | 8% | 35% |  |
-| 65.5–66.5% | 7% | 27% |  |
-| 66.5–67.5% | 7% | 20% |  |
-| 67.5–68.5% | 6% | 13% |  |
-| 68.5–69.5% | 4% | 6% |  |
-| 69.5–70.5% | 2% | 2% |  |
-| 70.5–71.5% | 0.5% | 0.6% |  |
-| 71.5–72.5% | 0.1% | 0.1% |  |
+| 54.5–55.5% | 0.7% | 99.8% |  |
+| 55.5–56.5% | 2% | 99.1% |  |
+| 56.5–57.5% | 3% | 97% |  |
+| 57.5–58.5% | 4% | 94% |  |
+| 58.5–59.5% | 4% | 91% |  |
+| 59.5–60.5% | 6% | 86% |  |
+| 60.5–61.5% | 9% | 80% |  |
+| 61.5–62.5% | 10% | 71% |  |
+| 62.5–63.5% | 9% | 61% |  |
+| 63.5–64.5% | 8% | 52% | Median |
+| 64.5–65.5% | 7% | 44% |  |
+| 65.5–66.5% | 8% | 37% |  |
+| 66.5–67.5% | 9% | 29% |  |
+| 67.5–68.5% | 9% | 20% |  |
+| 68.5–69.5% | 6% | 10% |  |
+| 69.5–70.5% | 3% | 4% |  |
+| 70.5–71.5% | 0.9% | 1.1% |  |
+| 71.5–72.5% | 0.2% | 0.2% |  |
 | 72.5–73.5% | 0% | 0% |  |
 
 ### Fidesz–Kereszténydemokrata Néppárt (PfE)
@@ -199,19 +200,19 @@ Only polls for which at least the sample size has been published are included in
 | 14.5–15.5% | 0% | 100% |  |
 | 15.5–16.5% | 0% | 100% |  |
 | 16.5–17.5% | 0.3% | 100% |  |
-| 17.5–18.5% | 2% | 99.7% |  |
-| 18.5–19.5% | 4% | 98% |  |
-| 19.5–20.5% | 5% | 94% |  |
-| 20.5–21.5% | 6% | 89% |  |
-| 21.5–22.5% | 6% | 83% |  |
-| 22.5–23.5% | 8% | 77% |  |
-| 23.5–24.5% | 11% | 70% |  |
-| 24.5–25.5% | 16% | 59% | Median |
-| 25.5–26.5% | 19% | 43% |  |
-| 26.5–27.5% | 14% | 24% |  |
-| 27.5–28.5% | 7% | 10% |  |
+| 17.5–18.5% | 1.3% | 99.7% |  |
+| 18.5–19.5% | 3% | 98% |  |
+| 19.5–20.5% | 5% | 95% |  |
+| 20.5–21.5% | 5% | 90% |  |
+| 21.5–22.5% | 7% | 85% |  |
+| 22.5–23.5% | 10% | 79% |  |
+| 23.5–24.5% | 13% | 69% |  |
+| 24.5–25.5% | 17% | 56% | Median |
+| 25.5–26.5% | 18% | 39% |  |
+| 26.5–27.5% | 12% | 21% |  |
+| 27.5–28.5% | 6% | 9% |  |
 | 28.5–29.5% | 2% | 3% |  |
-| 29.5–30.5% | 0.6% | 0.8% |  |
+| 29.5–30.5% | 0.6% | 0.7% |  |
 | 30.5–31.5% | 0.1% | 0.1% |  |
 | 31.5–32.5% | 0% | 0% |  |
 
@@ -264,7 +265,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#mindenki-magyarországa-mozgalom-(epp)">Mindenki Magyarországa Mozgalom (EPP)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#tisztelet-és-szabadság-(epp)">Tisztelet és Szabadság (EPP)</a> | 0 | 14 | 13–15 |13–15 | 13–15 | 12–16 |
 | <a href="#fidesz–kereszténydemokrata-néppárt-(pfe)">Fidesz–Kereszténydemokrata Néppárt (PfE)</a> | 0 | 5 | 4–6 |4–6 | 4–6 | 4–6 |
-| <a href="#mi-hazánk-mozgalom-(esn)">Mi Hazánk Mozgalom (ESN)</a> | 0 | 2 | 1–2 |1–2 | 1–2 | 1–3 |
+| <a href="#mi-hazánk-mozgalom-(esn)">Mi Hazánk Mozgalom (ESN)</a> | 0 | 2 | 1–2 |1–2 | 1–2 | 0–3 |
 | <a href="#jobbik-(ni)">Jobbik (NI)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#nép-pártján-(*)">Nép Pártján (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#második-reformkor-(*)">Második Reformkor (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
@@ -369,11 +370,11 @@ Only polls for which at least the sample size has been published are included in
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% | Majority |
-| 12 | 0.7% | 100% |  |
-| 13 | 21% | 99.3% |  |
-| 14 | 42% | 78% | Median |
-| 15 | 36% | 37% |  |
-| 16 | 0.8% | 0.8% |  |
+| 12 | 0.6% | 100% |  |
+| 13 | 18% | 99.4% |  |
+| 14 | 36% | 82% | Median |
+| 15 | 43% | 45% |  |
+| 16 | 2% | 2% |  |
 | 17 | 0% | 0% |  |
 
 ### Fidesz–Kereszténydemokrata Néppárt (PfE)
@@ -387,11 +388,11 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.4% | 100% |  |
-| 4 | 19% | 99.6% |  |
-| 5 | 40% | 81% | Median |
-| 6 | 41% | 41% |  |
-| 7 | 0.5% | 0.5% |  |
+| 3 | 0.3% | 100% |  |
+| 4 | 17% | 99.7% |  |
+| 5 | 47% | 83% | Median |
+| 6 | 36% | 36% |  |
+| 7 | 0.4% | 0.4% |  |
 | 8 | 0% | 0% |  |
 
 ### Mi Hazánk Mozgalom (ESN)
@@ -402,10 +403,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0.1% | 100% | Last Result |
-| 1 | 38% | 99.9% |  |
-| 2 | 60% | 61% | Median |
-| 3 | 1.0% | 1.0% |  |
+| 0 | 1.0% | 100% | Last Result |
+| 1 | 46% | 99.0% |  |
+| 2 | 52% | 53% | Median |
+| 3 | 0.9% | 0.9% |  |
 | 4 | 0% | 0% |  |
 
 ### Jobbik (NI)
@@ -437,7 +438,7 @@ Only polls for which at least the sample size has been published are included in
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Mindenki Magyarországa Mozgalom (EPP) – Tisztelet és Szabadság (EPP) | 0 | 14 | 100% | 13–15 | 13–15 | 13–15 | 12–16 |
 | Fidesz–Kereszténydemokrata Néppárt (PfE) | 0 | 5 | 0% | 4–6 | 4–6 | 4–6 | 4–6 |
-| Mi Hazánk Mozgalom (ESN) | 0 | 2 | 0% | 1–2 | 1–2 | 1–2 | 1–3 |
+| Mi Hazánk Mozgalom (ESN) | 0 | 2 | 0% | 1–2 | 1–2 | 1–2 | 0–3 |
 | Demokratikus Koalíció (S&D) – Magyar Szocialista Párt (S&D) – Magyar Szocialista Párt–Párbeszéd (S&D) – Szocialisták és demokraták (S&D) – United Opposition (S&D) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 | Együtt (Greens/EFA) – Lehet Más a Politika (Greens/EFA) – Magyar Kétfarkú Kutya Párt (Greens/EFA) – Párbeszéd (Greens/EFA) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 | Jobbik (NI) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
@@ -461,11 +462,11 @@ Only polls for which at least the sample size has been published are included in
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% | Majority |
-| 12 | 0.7% | 100% |  |
-| 13 | 21% | 99.3% |  |
-| 14 | 42% | 78% | Median |
-| 15 | 36% | 37% |  |
-| 16 | 0.8% | 0.8% |  |
+| 12 | 0.6% | 100% |  |
+| 13 | 18% | 99.4% |  |
+| 14 | 36% | 82% | Median |
+| 15 | 43% | 45% |  |
+| 16 | 2% | 2% |  |
 | 17 | 0% | 0% |  |
 
 ### Fidesz–Kereszténydemokrata Néppárt (PfE)
@@ -477,11 +478,11 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.4% | 100% |  |
-| 4 | 19% | 99.6% |  |
-| 5 | 40% | 81% | Median |
-| 6 | 41% | 41% |  |
-| 7 | 0.5% | 0.5% |  |
+| 3 | 0.3% | 100% |  |
+| 4 | 17% | 99.7% |  |
+| 5 | 47% | 83% | Median |
+| 6 | 36% | 36% |  |
+| 7 | 0.4% | 0.4% |  |
 | 8 | 0% | 0% |  |
 
 ### Mi Hazánk Mozgalom (ESN)
@@ -490,10 +491,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0.1% | 100% | Last Result |
-| 1 | 38% | 99.9% |  |
-| 2 | 60% | 61% | Median |
-| 3 | 1.0% | 1.0% |  |
+| 0 | 1.0% | 100% | Last Result |
+| 1 | 46% | 99.0% |  |
+| 2 | 52% | 53% | Median |
+| 3 | 0.9% | 0.9% |  |
 | 4 | 0% | 0% |  |
 
 ### Demokratikus Koalíció (S&D) – Magyar Szocialista Párt (S&D) – Magyar Szocialista Párt–Párbeszéd (S&D) – Szocialisták és demokraták (S&D) – United Opposition (S&D)
@@ -531,7 +532,7 @@ Only polls for which at least the sample size has been published are included in
 
 ## Technical Information
 
-+ **Number of polls included in this average:** 6
++ **Number of polls included in this average:** 7
 + **Lowest number of simulations done in a poll included in this average:** 2,097,152
-+ **Total number of simulations done in the polls included in this average:** 12,582,912
++ **Total number of simulations done in the polls included in this average:** 14,680,064
 + **Error estimate:** 0.34%
