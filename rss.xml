@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/hungarian_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Wed, 18 Nov 2026 19:38:43 +0100</pubDate>
+    <pubDate>Mon, 23 Nov 2026 17:31:06 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by 21 Kutatóközpont, 5–12 November 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-12-21Kutatóközpont.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Mi Hazánk Mozgalom (ESN): 0–1 seats&lt;/li&gt;&lt;li&gt;Tisztelet és Szabadság (EPP): 14–16 seats&lt;/li&gt;&lt;li&gt;Fidesz–Kereszténydemokrata Néppárt (PfE): 4–6 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-12-21Kutatóközpont-seats.png"
+        length="143952"
+        type="image/png"/>
+      <pubDate>Mon, 23 Nov 2026 17:31:06 +0100</pubDate>
+      <dc:date>2026-11-23T17:31:06.91377+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by 21 Kutatóközpont, 5–12 November 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-12-21Kutatóközpont.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-12-21Kutatóközpont-coalitions-seats.png"
+        length="179729"
+        type="image/png"/>
+      <pubDate>Mon, 23 Nov 2026 17:31:06 +0100</pubDate>
+      <dc:date>2026-11-23T17:31:06.91377+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by 21 Kutatóközpont, 5–12 November 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-12-21Kutatóközpont.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Mi Hazánk Mozgalom (ESN): 4.7–7.7%&lt;/li&gt;&lt;li&gt;Tisztelet és Szabadság (EPP): 65.0–70.8%&lt;/li&gt;&lt;li&gt;Fidesz–Kereszténydemokrata Néppárt (PfE): 21.4–26.7%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-12-21Kutatóközpont.png"
+        length="155636"
+        type="image/png"/>
+      <pubDate>Mon, 23 Nov 2026 17:31:06 +0100</pubDate>
+      <dc:date>2026-11-23T17:31:06.91377+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Medián for HVG, 29 October–4 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-11-04-Medián.html#seats</link>
@@ -940,7 +970,7 @@
       <dc:date>2026-04-23T17:27:23.421658+02:00</dc:date>
     </item>
     <item>
-      <title>Opinion Poll by Medián, 7–11 April 2026 – Seat Projections for the Parties</title>
+      <title>Opinion Poll by Medián, 8–11 April 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-04-11-Medián.html#seats</link>
       <description>&lt;ul&gt;&lt;li&gt;Mi Hazánk Mozgalom (ESN): 0–1 seats&lt;/li&gt;&lt;li&gt;Magyar Kétfarkú Kutya Párt (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Tisztelet és Szabadság (EPP): 11–13 seats&lt;/li&gt;&lt;li&gt;Fidesz–Kereszténydemokrata Néppárt (PfE): 8–9 seats&lt;/li&gt;&lt;li&gt;Demokratikus Koalíció (S&amp;amp;D): 0 seats&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://filipvanlaenen.github.io/hungarian_ep_polls/2026-04-11-Medián-seats.png"
@@ -950,7 +980,7 @@
       <dc:date>2026-04-13T21:18:42.31697+02:00</dc:date>
     </item>
     <item>
-      <title>Opinion Poll by Medián, 7–11 April 2026 – Seat Projections for a Selection of Coalitions</title>
+      <title>Opinion Poll by Medián, 8–11 April 2026 – Seat Projections for a Selection of Coalitions</title>
       <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-04-11-Medián.html#coalitions</link>
       <description>TBD</description>
       <enclosure url="https://filipvanlaenen.github.io/hungarian_ep_polls/2026-04-11-Medián-coalitions-seats.png"
@@ -960,7 +990,7 @@
       <dc:date>2026-04-13T21:18:42.31697+02:00</dc:date>
     </item>
     <item>
-      <title>Opinion Poll by Medián, 7–11 April 2026 – Voting Intentions</title>
+      <title>Opinion Poll by Medián, 8–11 April 2026 – Voting Intentions</title>
       <link>https://filipvanlaenen.github.io/hungarian_ep_polls/2026-04-11-Medián.html</link>
       <description>&lt;ul&gt;&lt;li&gt;Mi Hazánk Mozgalom (ESN): 4.0–6.2%&lt;/li&gt;&lt;li&gt;Magyar Kétfarkú Kutya Párt (Greens/EFA): 0.6–1.6%&lt;/li&gt;&lt;li&gt;Tisztelet és Szabadság (EPP): 52.3–57.4%&lt;/li&gt;&lt;li&gt;Fidesz–Kereszténydemokrata Néppárt (PfE): 35.5–40.4%&lt;/li&gt;&lt;li&gt;Demokratikus Koalíció (S&amp;amp;D): 0.6–1.6%&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://filipvanlaenen.github.io/hungarian_ep_polls/2026-04-11-Medián.png"
@@ -5109,6 +5139,6 @@
       <pubDate>Sun, 21 Jul 2024 12:01:18 +0200</pubDate>
       <dc:date>2024-07-21T12:01:18.625596+02:00</dc:date>
     </item>
-    <dc:date>2026-11-18T19:38:43.775245+01:00</dc:date>
+    <dc:date>2026-11-23T17:31:06.91377+01:00</dc:date>
   </channel>
 </rss>
