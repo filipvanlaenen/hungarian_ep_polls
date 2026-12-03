@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 25.0% | 20.6–27.7% | 19.5–28.3% | 18.9–28.7% | 17.8–29.7% |
+| N/A | [Poll Average](average.html) | 24.4% | 20.0–27.8% | 19.2–28.3% | 18.6–28.8% | 17.6–29.9% |
+| [19–24 November 2026](2026-11-24-RepublikonIntézet.html) | Republikon Intézet | 22.8% | 21.2–24.6% | 20.7–25.1% | 20.3–25.5% | 19.5–26.4% |
 | [10–13 November 2026](2026-11-13-NézőpontIntézet.html) | Nézőpont Intézet | 27.0% | 25.3–28.9% | 24.8–29.4% | 24.3–29.8% | 23.5–30.7% |
 | [13 November 2026](2026-11-13-Europion.html) | Europion | 27.0% | 25.9–28.2% | 25.6–28.5% | 25.3–28.8% | 24.8–29.4% |
 | [5–12 November 2026](2026-11-12-21Kutatóközpont.html) | 21 Kutatóközpont | 24.0% | 22.3–25.8% | 21.9–26.3% | 21.4–26.7% | 20.7–27.6% |
@@ -45,7 +46,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [8–9 May 2026](2026-05-09-Europion.html) | Europion | 26.8% | 25.5–28.1% | 25.1–28.4% | 24.8–28.7% | 24.3–29.4% |
 | [27 April–2 May 2026](2026-05-02-Medián.html) | Medián <br> HVG and RTL | 24.0% | 22.3–25.8% | 21.9–26.3% | 21.4–26.7% | 20.7–27.6% |
 | [15–20 April 2026](2026-04-20-Medián.html) | Medián <br> HVG and RTL | 25.0% | 23.3–26.8% | 22.8–27.3% | 22.4–27.8% | 21.6–28.7% |
-| [7–11 April 2026](2026-04-11-Medián.html) | Medián | 37.9% | 36.3–39.6% | 35.9–40.0% | 35.5–40.4% | 34.8–41.2% |
+| [8–11 April 2026](2026-04-11-Medián.html) | Medián | 37.9% | 36.3–39.6% | 35.9–40.0% | 35.5–40.4% | 34.8–41.2% |
 | [9–11 April 2026](2026-04-11-AlapjogokértKözpont.html) | Alapjogokért Központ | 44.4% | 42.4–46.4% | 41.8–47.0% | 41.3–47.5% | 40.4–48.5% |
 | [7–10 April 2026](2026-04-10-MinervaIntézet.html) | Minerva Intézet | 41.0% | 39.9–42.1% | 39.6–42.5% | 39.4–42.7% | 38.9–43.3% |
 | [5–10 April 2026](2026-04-10-AtlasIntel.html) | Atlas Intel | 39.3% | 37.8–40.9% | 37.3–41.4% | 36.9–41.7% | 36.2–42.5% |
@@ -216,20 +217,20 @@ The following table shows the probability mass function per percentage block of 
 | 13.5–14.5% | 0% | 100% |  |
 | 14.5–15.5% | 0% | 100% |  |
 | 15.5–16.5% | 0% | 100% |  |
-| 16.5–17.5% | 0.3% | 100% |  |
-| 17.5–18.5% | 1.3% | 99.7% |  |
-| 18.5–19.5% | 3% | 98% |  |
-| 19.5–20.5% | 5% | 95% |  |
-| 20.5–21.5% | 5% | 90% |  |
-| 21.5–22.5% | 7% | 85% |  |
-| 22.5–23.5% | 10% | 79% |  |
-| 23.5–24.5% | 12% | 69% |  |
-| 24.5–25.5% | 14% | 57% | Median |
-| 25.5–26.5% | 16% | 43% |  |
-| 26.5–27.5% | 15% | 27% |  |
-| 27.5–28.5% | 8% | 12% |  |
-| 28.5–29.5% | 3% | 3% |  |
-| 29.5–30.5% | 0.6% | 0.7% |  |
+| 16.5–17.5% | 0.4% | 100% |  |
+| 17.5–18.5% | 2% | 99.6% |  |
+| 18.5–19.5% | 5% | 98% |  |
+| 19.5–20.5% | 7% | 93% |  |
+| 20.5–21.5% | 8% | 86% |  |
+| 21.5–22.5% | 9% | 79% |  |
+| 22.5–23.5% | 11% | 70% |  |
+| 23.5–24.5% | 10% | 59% | Median |
+| 24.5–25.5% | 9% | 48% |  |
+| 25.5–26.5% | 12% | 39% |  |
+| 26.5–27.5% | 15% | 28% |  |
+| 27.5–28.5% | 9% | 13% |  |
+| 28.5–29.5% | 3% | 4% |  |
+| 29.5–30.5% | 0.7% | 0.8% |  |
 | 30.5–31.5% | 0.1% | 0.1% |  |
 | 31.5–32.5% | 0% | 0% |  |
 
@@ -243,6 +244,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
+| [19–24 November 2026](2026-11-24-RepublikonIntézet.html) | Republikon Intézet | 5 | 4–5 | 4–5 | 4–5 | 4–6 |
 | [10–13 November 2026](2026-11-13-NézőpontIntézet.html) | Nézőpont Intézet | 6 | 5–6 | 5–6 | 5–6 | 5–7 |
 | [13 November 2026](2026-11-13-Europion.html) | Europion | 6 | 6 | 5–6 | 5–6 | 5–6 |
 | [5–12 November 2026](2026-11-12-21Kutatóközpont.html) | 21 Kutatóközpont | 5 | 5 | 5–6 | 4–6 | 4–6 |
@@ -277,7 +279,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [8–9 May 2026](2026-05-09-Europion.html) | Europion | 6 | 5–6 | 5–6 | 5–6 | 5–6 |
 | [27 April–2 May 2026](2026-05-02-Medián.html) | Medián <br> HVG and RTL | 5 | 5 | 5–6 | 4–6 | 4–6 |
 | [15–20 April 2026](2026-04-20-Medián.html) | Medián <br> HVG and RTL | 5 | 5–6 | 5–6 | 5–6 | 5–6 |
-| [7–11 April 2026](2026-04-11-Medián.html) | Medián | 8 | 8–9 | 8–9 | 8–9 | 7–9 |
+| [8–11 April 2026](2026-04-11-Medián.html) | Medián | 8 | 8–9 | 8–9 | 8–9 | 7–9 |
 | [9–11 April 2026](2026-04-11-AlapjogokértKözpont.html) | Alapjogokért Központ | 10 | 10–11 | 10–11 | 9–11 | 9–11 |
 | [7–10 April 2026](2026-04-10-MinervaIntézet.html) | Minerva Intézet | 9 | 9–10 | 9–10 | 9–10 | 9–10 |
 | [5–10 April 2026](2026-04-10-AtlasIntel.html) | Atlas Intel | 9 | 8–9 | 8–9 | 8–9 | 8–10 |
@@ -436,10 +438,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.3% | 100% |  |
-| 4 | 17% | 99.7% |  |
-| 5 | 44% | 83% | Median |
-| 6 | 39% | 39% |  |
+| 3 | 0.5% | 100% |  |
+| 4 | 21% | 99.5% |  |
+| 5 | 44% | 78% | Median |
+| 6 | 34% | 34% |  |
 | 7 | 0.2% | 0.2% |  |
 | 8 | 0% | 0% |  |
 
