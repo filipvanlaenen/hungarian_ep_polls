@@ -63,7 +63,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#mlp-(re)">MLP (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#momentum-mozgalom-(re)">Momentum Mozgalom (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#mindenki-magyarországa-mozgalom-(epp)">Mindenki Magyarországa Mozgalom (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#tisztelet-és-szabadság-(epp)">Tisztelet és Szabadság (EPP)</a> | 0.0% | 65.8% | 58.9–69.0% |58.3–69.7% | 57.9–70.2% | 57.1–71.2% |
+| <a href="#tisztelet-és-szabadság-(epp)">Tisztelet és Szabadság (EPP)</a> | 0.0% | 65.8% | 59.0–69.0% |58.3–69.7% | 57.9–70.2% | 57.1–71.2% |
 | <a href="#fidesz–kereszténydemokrata-néppárt-(pfe)">Fidesz–Kereszténydemokrata Néppárt (PfE)</a> | 0.0% | 24.4% | 20.0–27.8% |19.2–28.3% | 18.6–28.8% | 17.6–29.9% |
 | <a href="#mi-hazánk-mozgalom-(esn)">Mi Hazánk Mozgalom (ESN)</a> | 0.0% | 9.0% | 5.9–11.2% |5.5–11.7% | 5.2–12.2% | 4.7–13.1% |
 | <a href="#jobbik-(ni)">Jobbik (NI)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
@@ -83,10 +83,10 @@ Only polls for which at least the sample size has been published are included in
 | 3.5–4.5% | 0.3% | 100% |  |
 | 4.5–5.5% | 5% | 99.7% |  |
 | 5.5–6.5% | 15% | 95% |  |
-| 6.5–7.5% | 14% | 79% |  |
+| 6.5–7.5% | 15% | 79% |  |
 | 7.5–8.5% | 10% | 65% |  |
 | 8.5–9.5% | 14% | 55% | Median |
-| 9.5–10.5% | 21% | 41% |  |
+| 9.5–10.5% | 22% | 41% |  |
 | 10.5–11.5% | 13% | 19% |  |
 | 11.5–12.5% | 5% | 6% |  |
 | 12.5–13.5% | 1.3% | 1.5% |  |
@@ -355,7 +355,7 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0.5% | 100% |  |
-| 4 | 21% | 99.5% |  |
+| 4 | 22% | 99.5% |  |
 | 5 | 44% | 78% | Median |
 | 6 | 34% | 34% |  |
 | 7 | 0.2% | 0.2% |  |
@@ -445,7 +445,7 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0.5% | 100% |  |
-| 4 | 21% | 99.5% |  |
+| 4 | 22% | 99.5% |  |
 | 5 | 44% | 78% | Median |
 | 6 | 34% | 34% |  |
 | 7 | 0.2% | 0.2% |  |
@@ -499,6 +499,6 @@ Only polls for which at least the sample size has been published are included in
 ## Technical Information
 
 + **Number of polls included in this average:** 5
-+ **Lowest number of simulations done in a poll included in this average:** 1,048,576
-+ **Total number of simulations done in the polls included in this average:** 8,388,608
++ **Lowest number of simulations done in a poll included in this average:** 2,097,152
++ **Total number of simulations done in the polls included in this average:** 10,485,760
 + **Error estimate:** 0.18%
