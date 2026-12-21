@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 65.8% | 58.9–69.0% | 58.3–69.7% | 57.9–70.2% | 57.1–71.2% |
+| N/A | [Poll Average](average.html) | 65.8% | 59.0–69.0% | 58.3–69.7% | 57.9–70.2% | 57.1–71.2% |
 | [19–24 November 2026](2026-11-24-RepublikonIntézet.html) | Republikon Intézet | 66.3% | 64.3–68.2% | 63.8–68.7% | 63.3–69.2% | 62.4–70.1% |
 | [10–13 November 2026](2026-11-13-NézőpontIntézet.html) | Nézőpont Intézet | 62.0% | 60.0–63.9% | 59.4–64.5% | 58.9–65.0% | 58.0–65.9% |
 | [13 November 2026](2026-11-13-Europion.html) | Europion | 59.0% | 57.8–60.3% | 57.4–60.6% | 57.1–60.9% | 56.5–61.5% |

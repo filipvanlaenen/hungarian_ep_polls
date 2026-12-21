@@ -13,7 +13,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | N/A | [Poll Average](average.html) | 24.4% | 20.0–27.8% | 19.2–28.3% | 18.6–28.8% | 17.6–29.9% |
 | [19–24 November 2026](2026-11-24-RepublikonIntézet.html) | Republikon Intézet | 22.8% | 21.2–24.6% | 20.7–25.1% | 20.3–25.5% | 19.5–26.4% |
 | [10–13 November 2026](2026-11-13-NézőpontIntézet.html) | Nézőpont Intézet | 27.0% | 25.3–28.9% | 24.8–29.4% | 24.3–29.8% | 23.5–30.7% |
-| [13 November 2026](2026-11-13-Europion.html) | Europion | 27.0% | 25.9–28.2% | 25.6–28.5% | 25.3–28.8% | 24.8–29.4% |
+| [13 November 2026](2026-11-13-Europion.html) | Europion | 27.0% | 25.9–28.2% | 25.6–28.5% | 25.3–28.8% | 24.8–29.3% |
 | [5–12 November 2026](2026-11-12-21Kutatóközpont.html) | 21 Kutatóközpont | 24.0% | 22.3–25.8% | 21.9–26.3% | 21.4–26.7% | 20.7–27.6% |
 | [29 October–4 November 2026](2026-11-04-Medián.html) | Medián <br> HVG | 20.0% | 18.4–21.7% | 18.0–22.2% | 17.6–22.6% | 16.9–23.4% |
 | [28 October–2 November 2026](2026-11-02-RepublikonIntézet.html) | Republikon Intézet | 26.0% | 24.3–27.8% | 23.8–28.4% | 23.4–28.8% | 22.6–29.7% |
@@ -439,7 +439,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0.5% | 100% |  |
-| 4 | 21% | 99.5% |  |
+| 4 | 22% | 99.5% |  |
 | 5 | 44% | 78% | Median |
 | 6 | 34% | 34% |  |
 | 7 | 0.2% | 0.2% |  |

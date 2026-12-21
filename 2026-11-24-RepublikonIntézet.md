@@ -12,7 +12,7 @@
 |:-----:|:-----------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Tisztelet és Szabadság (EPP) | 0.0% | 66.3% | 64.3–68.2% |63.8–68.7% |63.3–69.2% |62.4–70.1% |
 | Fidesz–Kereszténydemokrata Néppárt (PfE) | 0.0% | 22.8% | 21.2–24.6% |20.7–25.1% |20.3–25.5% |19.5–26.4% |
-| Mi Hazánk Mozgalom (ESN) | 0.0% | 6.9% | 6.0–8.0% |5.7–8.4% |5.5–8.7% |5.1–9.2% |
+| Mi Hazánk Mozgalom (ESN) | 0.0% | 6.9% | 6.0–8.0% |5.7–8.4% |5.5–8.6% |5.1–9.2% |
 
 *Note:* The poll result column reflects the actual value used in the calculations. Published results may vary slightly, and in addition be rounded to fewer digits.
 
@@ -53,7 +53,7 @@
 | 12 | 0% | 100% |  |
 | 13 | 0% | 100% |  |
 | 14 | 4% | 100% |  |
-| 15 | 86% | 96% | Median |
+| 15 | 85% | 96% | Median |
 | 16 | 10% | 10% |  |
 | 17 | 0% | 0% |  |
 
@@ -137,6 +137,6 @@
 ### Calculations
 
 + **Sample size:** 1000
-+ **Simulations done:** 1,048,576
-+ **Error estimate:** 0.09%
++ **Simulations done:** 2,097,152
++ **Error estimate:** 0.17%
 
