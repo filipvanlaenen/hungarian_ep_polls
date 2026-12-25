@@ -1,0 +1,141 @@
+# Opinion Poll by Republikon Intézet, 11–15 December 2026
+
+<p align="center"><a href="#voting-intentions">Voting Intentions</a> | <a href="#seats">Seats</a> | <a href="#coalitions">Coalitions</a> | <a href="#technical-information">Technical Information</a></p>
+
+## Voting Intentions
+
+![Graph with voting intentions not yet produced](2026-12-15-RepublikonIntézet.png "Voting Intentions")
+
+### Confidence Intervals
+
+| Party | Last Result | Poll Result | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
+|:-----:|:-----------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
+| Tisztelet és Szabadság (EPP) | 0.0% | 71.0% | 69.1–72.8% |68.6–73.3% |68.1–73.7% |67.2–74.6% |
+| Fidesz–Kereszténydemokrata Néppárt (PfE) | 0.0% | 20.0% | 18.4–21.7% |18.0–22.2% |17.6–22.6% |16.9–23.4% |
+| Mi Hazánk Mozgalom (ESN) | 0.0% | 7.0% | 6.1–8.2% |5.8–8.5% |5.6–8.8% |5.2–9.3% |
+
+*Note:* The poll result column reflects the actual value used in the calculations. Published results may vary slightly, and in addition be rounded to fewer digits.
+
+## Seats
+
+![Graph with seats not yet produced](2026-12-15-RepublikonIntézet-seats.png "Seats")
+
+![Graph with seating plan not yet produced](2026-12-15-RepublikonIntézet-seating-plan.png "Seating Plan")
+
+### Confidence Intervals
+
+| Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
+|:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
+| <a href="#tisztelet-és-szabadság-(epp)">Tisztelet és Szabadság (EPP)</a> | 0 | 16 | 15–16 |15–16 |15–16 |15–17 |
+| <a href="#fidesz–kereszténydemokrata-néppárt-(pfe)">Fidesz–Kereszténydemokrata Néppárt (PfE)</a> | 0 | 4 | 4 |4–5 |4–5 |3–5 |
+| <a href="#mi-hazánk-mozgalom-(esn)">Mi Hazánk Mozgalom (ESN)</a> | 0 | 1 | 1 |1 |1–2 |1–2 |
+
+### Tisztelet és Szabadság (EPP)
+
+*For a full overview of the results for this party, see the [Tisztelet és Szabadság (EPP)](party-tiszteletésszabadságepp.html) page.*
+
+![Graph with seats probability mass function not yet produced](2026-12-15-RepublikonIntézet-seats-pmf-tiszteletésszabadságepp.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 0% | 100% | Last Result |
+| 1 | 0% | 100% |  |
+| 2 | 0% | 100% |  |
+| 3 | 0% | 100% |  |
+| 4 | 0% | 100% |  |
+| 5 | 0% | 100% |  |
+| 6 | 0% | 100% |  |
+| 7 | 0% | 100% |  |
+| 8 | 0% | 100% |  |
+| 9 | 0% | 100% |  |
+| 10 | 0% | 100% |  |
+| 11 | 0% | 100% | Majority |
+| 12 | 0% | 100% |  |
+| 13 | 0% | 100% |  |
+| 14 | 0% | 100% |  |
+| 15 | 12% | 100% |  |
+| 16 | 86% | 88% | Median |
+| 17 | 1.4% | 1.4% |  |
+| 18 | 0% | 0% |  |
+
+### Fidesz–Kereszténydemokrata Néppárt (PfE)
+
+*For a full overview of the results for this party, see the [Fidesz–Kereszténydemokrata Néppárt (PfE)](party-fidesz–kereszténydemokratanéppártpfe.html) page.*
+
+![Graph with seats probability mass function not yet produced](2026-12-15-RepublikonIntézet-seats-pmf-fidesz–kereszténydemokratanéppártpfe.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 0% | 100% | Last Result |
+| 1 | 0% | 100% |  |
+| 2 | 0% | 100% |  |
+| 3 | 1.4% | 100% |  |
+| 4 | 89% | 98.6% | Median |
+| 5 | 10% | 10% |  |
+| 6 | 0% | 0% |  |
+
+### Mi Hazánk Mozgalom (ESN)
+
+*For a full overview of the results for this party, see the [Mi Hazánk Mozgalom (ESN)](party-mihazánkmozgalomesn.html) page.*
+
+![Graph with seats probability mass function not yet produced](2026-12-15-RepublikonIntézet-seats-pmf-mihazánkmozgalomesn.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 0.2% | 100% | Last Result |
+| 1 | 97% | 99.8% | Median |
+| 2 | 3% | 3% |  |
+| 3 | 0% | 0% |  |
+
+
+## Coalitions
+
+![Graph with coalitions seats not yet produced](2026-12-15-RepublikonIntézet-coalitions-seats.png "Coalitions Seats")
+
+### Confidence Intervals
+
+| Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
+|:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
+| Fidesz–Kereszténydemokrata Néppárt (PfE) | 0 | 4 | 0% | 4 | 4–5 | 4–5 | 3–5 |
+| Mi Hazánk Mozgalom (ESN) | 0 | 1 | 0% | 1 | 1 | 1–2 | 1–2 |
+
+### Fidesz–Kereszténydemokrata Néppárt (PfE)
+
+![Graph with seats probability mass function not yet produced](2026-12-15-RepublikonIntézet-coalitions-seats-pmf-fidesz–kdnp.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 0% | 100% | Last Result |
+| 1 | 0% | 100% |  |
+| 2 | 0% | 100% |  |
+| 3 | 1.4% | 100% |  |
+| 4 | 89% | 98.6% | Median |
+| 5 | 10% | 10% |  |
+| 6 | 0% | 0% |  |
+
+### Mi Hazánk Mozgalom (ESN)
+
+![Graph with seats probability mass function not yet produced](2026-12-15-RepublikonIntézet-coalitions-seats-pmf-hazánk.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 0.2% | 100% | Last Result |
+| 1 | 97% | 99.8% | Median |
+| 2 | 3% | 3% |  |
+| 3 | 0% | 0% |  |
+
+
+## Technical Information
+
+### Opinion Poll
+
++ **Polling firm:** Republikon Intézet
++ **Commissioner(s):** —
++ **Fieldwork period:** 11–15 December 2026
+
+### Calculations
+
++ **Sample size:** 1000
++ **Simulations done:** 2,097,152
++ **Error estimate:** 0.08%
+
